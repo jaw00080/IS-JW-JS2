@@ -1,0 +1,69 @@
+/* Apologies for how messy this css is. I kept breaking things somehow making it. */
+
+
+#header {   /* The header at the top of the page. I made it 50% of the width of the page and made it 20px away from the top of the page. */
+    background-color:green;
+    color:white;
+    margin:20px auto;
+    width:50%;
+    padding:15px;
+    border: 2px solid black;
+    box-sizing:border-box;
+}
+
+#header h1, #header p { /* Aligns the text in the header. */
+    text-align:center;
+}
+
+#main { /* Main box that has the input form and button */
+    width:50%;
+    margin:20px auto;
+    padding:15px;
+    border:2px solid black;
+    text-align:left;
+    box-sizing:border-box;
+}
+
+#main label { 
+    display:block;
+    margin-bottom:20px;
+    font-size:larger;
+    font-weight:bold;
+}
+
+#main input {
+    width:100%;
+    box-sizing:border-box; /*  Blanked super hard and had to use chatgpt to help with this because I couldn't get it to respect the padding.  */
+}
+
+#main button {
+    margin:15px auto;
+    color:white;
+    background-color:green;
+    padding:20px;
+    border:1px solid black;
+    display:block;
+}
+
+#list {
+    display:flex;
+    width:50%;
+    margin:20px auto;
+    border: 2px solid black;
+    box-sizing:border-box;
+
+}
+
+#numberWords, #words {
+    flex: 1;
+    padding: 35px;
+}
+
+#numberWords {
+    background-color:lightblue;
+}
+
+#words {
+    background-color:lightgreen;
+}
+
